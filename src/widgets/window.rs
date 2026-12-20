@@ -494,7 +494,6 @@ impl Window {
                 }
             }
         ));
-
     }
     fn set_bookmark_current_enabled(&self, enabled: bool) {
         self.lookup_action("bookmark-current").map(|y| {
@@ -745,8 +744,7 @@ impl Window {
                         let toast = adw::Toast::new("Page added to bookmarks");
                         adw::Toast::set_button_label(&toast, Some("View"));
                         adw::Toast::set_action_name(&toast, Some("win.show-bookmarks"));
-                        imp.toast_overlay
-                            .add_toast(toast);
+                        imp.toast_overlay.add_toast(toast);
                     }
                     Err(e) => {
                         error!("{}", e);
