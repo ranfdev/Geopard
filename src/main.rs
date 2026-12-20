@@ -130,7 +130,7 @@ fn main() {
     });
 
     let shortcuts: &[(&'static str, &[&str])] = &[
-        ("win.previous", &["<Alt>Left", "<Alt>KP_Left"]),
+        ("win.previous", &["<Alt>Left", "<Alt>KP_Left", "Back"]),
         ("win.next", &["<Alt>Right", "<Alt>KP_Right"]),
         ("win.reload", &["<Ctrl>r", "F5"]),
         ("win.show-bookmarks", &["<Ctrl>b"]),
